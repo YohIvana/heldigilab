@@ -1,0 +1,33 @@
+/* Trait : même style que le site, contours épais et ombres dures */
+:root{--ink:#0D1412;--ti:#0D1412;--soft:#F2F4F3;--line:#0D1412}
+html body{font-family:"DM Sans",system-ui,sans-serif}
+html body h1,html body h2,html body #titre,html body .info b,html body .note,html body .ra>div:first-child,html body .ra.pl b.n,html body #bord h1{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:-.03em}
+html body .logo{border:2px solid var(--ink);border-radius:10px;background:#fff;box-shadow:3px 3px 0 var(--ink);width:50px;height:50px;margin-bottom:8px}
+html body #rail button{border:2px solid transparent;border-radius:9px}
+html body #rail button:hover{background:var(--t)}
+html body #rail button[aria-current=true],html body #b-bord[aria-pressed=true]{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+html body #view,html body #cote{border:2px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink)}
+html body #entete{border-bottom:2px solid var(--ink);background:var(--soft)}
+html body #entete button,html body #loupe button{border-radius:8px}
+html body #lieu,html body #vues,html body #barre,html body #loupe,html body #carte,html body #avis{border:2px solid var(--ink);border-radius:10px;box-shadow:4px 4px 0 var(--ink)}
+html body #vues button{border-radius:6px}
+html body #barre button{border:2px solid var(--ink);border-radius:7px}
+html body #tags button{border:2px solid var(--ink);border-radius:7px;box-shadow:3px 3px 0 var(--ink);font-weight:600}
+html body #tags button.on{background:var(--v);color:#fff}
+html body .row button,html body .big,html body .rea button,html body .opts button,html body .pad button,html body #avis .row button,html body .ra .row button{border:2px solid var(--ink);border-radius:8px;font-weight:600;transition:transform .14s,box-shadow .14s}
+html body .row button:hover,html body .rea button:hover,html body .opts button:hover,html body .pad button:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+html body .row button:active,html body .rea button:active,html body .opts button:active,html body .pad button:active{transform:translate(2px,2px);box-shadow:none}
+html body .big,html body .row .big{border-color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+html body .row button[aria-pressed=true],html body .rea button[aria-pressed=true]{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+html body .rea .ok{border-color:var(--v);background:#EAF6F2}
+html body .info{border:2px solid var(--ink);border-radius:10px}
+html body .roles li{border:2px solid var(--ink);border-radius:8px}
+html body select,html body #panel input:not([type=range]),html body #panel textarea{border:2px solid var(--ink);border-radius:8px}
+html body .ra{border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);background:#fff}
+html body .ra>div:first-child span{border:2px solid var(--ink);border-radius:9px;color:var(--ink)}
+html body .ra>button.vig{border:2px solid var(--ink);border-radius:9px;background:var(--soft)}
+html body .ra.pl{background:var(--v)}
+html body .jauge,html body .bar20 i{height:13px;border:2px solid var(--ink);border-radius:4px;background:#fff}
+html body .jauge i{border-radius:0}
+html body main{gap:16px;padding:12px 18px 18px 4px}
+@media(max-width:760px),(max-aspect-ratio:85/100){html body main{padding:10px 14px 4px 10px;gap:12px}html body #rail{border-top:2px solid var(--ink);background:#fff}html body .ra{box-shadow:3px 3px 0 var(--ink)}}

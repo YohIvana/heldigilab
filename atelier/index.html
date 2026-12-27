@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HelpDigiLab atelier libre</title>
+<meta name="description" content="Laboratoire scolaire virtuel en 3D. L'élève s'y promène à la première personne, met ses gants, aménage sa salle avec paillasse, tabouret et microscope, dissèque une souris virtuelle, seul, en groupe avec rôles tournants ou en examen noté, explore cœur, oreille et digestion avec quiz, mélange des réactifs construit des molécules, mesure un pendule et utilise un microscope. Présenté comme un bureau virtuel : barre d'icônes, scène 3D, plan, raccourcis.">
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="trait.css"></head><body>
+<aside id="rail"><a class="logo" href="../index.html" title="Voir le site" aria-label="HelpDigiLab, voir le site"><svg width="26" height="29" viewBox="0 0 40 44" aria-hidden="true"><path d="M10.500 23h19l6 10.500Q38 41 30 41H10q-8 0-5.500-7.500z" fill="#00806A"/><path d="M14 32l4.500 4.500L27 28" fill="none" stroke="#fff" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 4v11L4.500 33.500Q2 41 10 41h20q8 0 5.500-7.500L25 15V4M11.500 3.500h17" fill="none" stroke="#10211D" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button id="b-bord" title="Raccourcis" aria-pressed="false"></button><nav id="nav" aria-label="Ateliers"></nav></aside>
+<main data-vue="deux"><div id="view"><svg id="lines" aria-hidden="true"></svg><div id="tags"></div>
+<p id="wait"><svg id="trace" width="92" height="101" viewBox="0 0 40 44" aria-hidden="true"><path pathLength="1" d="M15 4v11L4.500 33.500Q2 41 10 41h20q8 0 5.500-7.500L25 15V4M11.500 3.500h17"/><path pathLength="1" d="M14 32l4.500 4.500L27 28"/></svg><span>On allume le laboratoire…</span></p>
+<div id="lieu"><span id="ou" aria-live="polite"></span></div>
+<div id="vues" role="group" aria-label="Disposition de l'écran"><button data-vue="scene" title="Laboratoire seul"><i class="p"></i></button><button data-vue="deux" title="Laboratoire et panneau"><i></i><i class="p"></i></button><button data-vue="large" title="Grand panneau"><i class="p"></i><i></i></button></div>
+<div id="carte" title="Plan du laboratoire"></div>
+<div id="loupe"><button data-z="0.8" aria-label="Rapprocher">+</button><button data-z="r" aria-label="Recentrer la vue"></button><button data-z="1.25" aria-label="Éloigner">−</button></div>
+<div id="avis" hidden></div>
+<div id="barre"><div id="equip" role="group" aria-label="Équipement de protection"></div><button id="b-quiz" hidden></button></div></div>
+<div id="cote"><div id="entete"><b id="titre"></b><button id="b-large" title="Agrandir le panneau"></button><button id="b-ferme" title="Fermer le panneau"></button></div><section id="bord"></section><section id="panel" aria-live="polite"></section></div></main>
+<script src="../vendor/three.min.js"></script>
+<script src="bureau.js"></script><script src="mol.js"></script><script src="core.js"></script><script src="visite.js"></script><script src="labo.js"></script><script src="corps.js"></script><script src="chimie.js"></script><script src="physique.js"></script><script>demarrer()</script>
+</body></html>
