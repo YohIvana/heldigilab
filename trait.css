@@ -1,0 +1,157 @@
+/* Trait : contours épais, ombres dures, titres larges, mots surlignés. Se pose par-dessus site.css et app.css */
+:root{--encre:#0D1412;--doux:#56615D;--trait:#C9D0CD;--bord:#0D1412;--pale:#F2F4F3;--r:14px}
+html body{font-family:"DM Sans",system-ui,sans-serif}
+html body .b{border:2px solid var(--encre);border-radius:8px;box-shadow:4px 4px 0 var(--ombre,var(--encre));overflow:visible;font-weight:600;transition:transform .14s,box-shadow .14s,background .2s}
+html body .b::before{display:none}
+html body .b:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ombre,var(--encre))}
+html body .b:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--encre)}
+html body .b.s{box-shadow:4px 4px 0 var(--encre)}
+html body .b.s:hover{box-shadow:6px 6px 0 var(--encre)}
+html body .b.s:active{box-shadow:none}
+html body .b.doux,html body .b.inv{color:var(--encre)}
+html body .b.lien,html body .b.lien:hover,html body .b.lien:active{border:0;box-shadow:none;transform:none;color:var(--encre)}
+html body .b.pt{box-shadow:3px 3px 0 var(--ombre,var(--encre))}
+html body .b:disabled{border-color:#A3ABA8;box-shadow:none}
+html body .rang{gap:14px}
+html body mark{padding:0 .16em .04em;border-radius:3px;background:var(--v);color:#fff;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html body h1,html body h2,html body h3,html body .marque,html body .geant,html body .px,html body #ouverture p,html body #phrase p,html body .kp b,html body .gnote,html body .code-g,html body #compte{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:-.03em}
+html body .sur{display:block;margin-bottom:12px;font:600 14px/1.3 "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--doux)}
+html body .puces button{border:2px solid var(--encre);border-radius:8px;background:#fff}
+html body .puces button:hover{background:var(--teinte)}
+html body .puces button[aria-pressed=true]{background:var(--encre);box-shadow:3px 3px 0 var(--v)}
+html body .champ input,html body .champ select,html body .champ textarea{border:2px solid var(--encre);border-radius:8px;background:#fff;box-shadow:none}
+html body .champ input:focus,html body .champ select:focus,html body .champ textarea:focus{outline:0;box-shadow:4px 4px 0 var(--v)}
+html body .c,html body .c.pa,html body .c.pl,html body .carte,html body .carte-tp,html body .kp div,html body .tabl,html body .vide{border:2px solid var(--encre);border-radius:14px;box-shadow:6px 6px 0 var(--encre)}
+html body .c.pa{background:#F2F4F3}
+html body .st{padding:3px 11px;border:2px solid currentColor;background:#fff;font-weight:600}
+html body .gr{gap:clamp(20px,2.200vw,30px)}
+html body #tete{height:68px;border-bottom:2px solid var(--encre);transition:top .2s}
+html body.sommet #tete{top:40px}
+html body #annonce{position:absolute;inset:0 0 auto;z-index:9;display:flex;align-items:center;justify-content:center;gap:12px;height:40px;padding:0 14px;background:#0D1412fc;color:#fff;font-size:15px;white-space:nowrap}
+html body #annonce svg{width:16px;height:16px;fill:#4fd6b6}
+html body #annonce a{font-weight:600;text-underline-offset:4px}
+html body.app #annonce{display:none}
+html body #menu>a:not(.b),html body .sous>button{border-radius:8px}
+html body #menu>a:not(.b):hover,html body .sous>button:hover,html body #menu a[aria-current=page],html body .sous.ici>button{background:none;text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--v);text-underline-offset:7px}
+html body #menu>.b+.b{margin-left:12px}
+html body .sous>div{border:2px solid var(--encre);border-radius:12px;box-shadow:5px 5px 0 var(--encre)}
+html body .sous>div a,html body .sous>div a[aria-current=page]{border-radius:7px;text-decoration:none!important}
+html body .sous>div a:hover,html body .sous>div a[aria-current=page]{background:var(--teinte)!important}
+html body #ouvre{border:2px solid var(--encre);border-radius:8px;background:#fff;box-shadow:3px 3px 0 var(--encre)}
+html body #fil{bottom:-2px;height:4px}
+html body #ouverture svg{stroke-width:2.200}
+html body .page{padding-top:108px}
+html body .page .ouv{position:relative;justify-items:center;text-align:center;overflow:hidden}
+html body .page .ouv.img{text-align:left}
+html body .page .ouv.img>div{justify-items:start}
+html body .page .ouv.img img{max-height:none;padding:22px;border:2px solid var(--encre);border-radius:14px;box-shadow:8px 8px 0 var(--encre);background:var(--pale)}
+html body #scene section>div{padding-top:92px}
+html body #tags button{border:2px solid var(--encre);border-radius:8px;box-shadow:3px 3px 0 var(--encre)}
+html body #etapes a::before{border-radius:3px;box-shadow:0 0 0 2px var(--encre)}
+html body .carte .dit{border:2px solid var(--encre);border-radius:8px;background:var(--teinte)}
+html body .sel{border:2px solid var(--encre);border-radius:8px;box-shadow:none;font-weight:600}
+html body .sel::before{border-radius:4px}
+html body .sel[aria-pressed=true]{background:#fff;box-shadow:3px 3px 0 var(--encre)}
+html body .badge{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border:2px solid #C9D0CD;border-radius:99px;background:#fff;color:var(--encre);font-size:15px;font-weight:600}
+html body .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#00A886;animation:pouls 1.800s infinite}
+html body #defile{position:relative;z-index:3;overflow:hidden;background:var(--encre);color:#fff;padding:20px 0}
+html body #defile ul{display:flex;width:max-content;list-style:none;padding:0;animation:file 34s linear infinite}
+html body #defile:hover ul{animation-play-state:paused}
+html body #defile li{display:flex;align-items:center;padding-right:34px;font:600 21px/1.3 "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+html body #defile li::after{content:"";width:13px;height:13px;margin-left:34px;rotate:45deg;background:#4fd6b6}
+html body .pix{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+html body .pix i{position:absolute;width:var(--t);height:var(--t);left:var(--x);top:var(--y);border:1.500px solid #A9B3AF;background:#E4E9E7;animation:flotte var(--d) ease-in-out infinite alternate}
+html body #recit img,html body .choix img{border:2px solid var(--encre)}
+html body #recit img{border-radius:14px;box-shadow:7px 7px 0 var(--encre)}
+html body #recit figure:last-of-type img{transform:rotate(2deg)}
+html body #recit figure:first-of-type img{transform:rotate(-2deg)}
+html body #recit li{border-top:2px solid var(--encre)}
+html body #recit li:first-child{border:0}
+html body .choix img{border-width:0 0 2px}
+html body #promesse svg{padding:10px;border:2px solid var(--encre);border-radius:12px;stroke:var(--encre);stroke-width:1.900;box-shadow:4px 4px 0 var(--v)}
+html body .duel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+html body .duel div{padding:clamp(22px,3vw,38px);border:2px solid var(--encre);border-radius:14px;background:#F2F4F3;font-size:19px}
+html body .duel div+div{background:var(--encre);color:#fff;box-shadow:7px 7px 0 var(--v)}
+html body .duel div+div .sur{color:#A8B5B0}
+html body .duel li{padding:8px 0}
+html body .duel ul{list-style:none;padding:0}
+html body #pas li{border-top:2px solid var(--encre)}
+html body #pas li:first-child{border:0}
+html body #pas li>button::before{border-radius:3px}
+html body #cadre figure{border:2px solid var(--encre);border-radius:14px;box-shadow:10px 10px 0 var(--encre)}
+html body #cadre figcaption{border-bottom:2px solid var(--encre);background:#F2F4F3}
+html body #cadre figcaption i{width:12px;height:12px;background:#ff5f57}
+html body #cadre figcaption i:nth-child(2){background:#febc2e}
+html body #cadre figcaption i:nth-child(3){background:#28c840}
+html body #bravo{border:2px solid var(--encre);border-radius:18px;box-shadow:8px 8px 0 var(--encre)}
+html body #chiffres div{border-color:var(--encre)}
+html body #chiffres{border-bottom:2px solid var(--encre)}
+html body #public figure{border:2px solid var(--encre);border-radius:14px;box-shadow:8px 8px 0 var(--encre)}
+html body #public li{border-top:2px solid #C9D0CD}
+html body .tp span{border:2px solid var(--encre);border-radius:14px;background:#F2F4F3;box-shadow:6px 6px 0 var(--encre);transition:box-shadow .2s,background .2s}
+html body .tp:hover span{box-shadow:9px 9px 0 var(--v)}
+html body .tp b{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;margin-top:8px}
+html body .tp i{margin-top:8px}
+html body details,html body details:last-child{margin-bottom:14px;border:2px solid var(--encre);border-radius:10px;background:#fff}
+html body summary{padding:0 22px}
+html body summary::after{color:var(--encre)}
+html body details p{padding:0 22px 20px}
+html body #grille span{border:2px solid var(--encre);border-radius:12px;box-shadow:6px 6px 0 var(--encre)}
+html body dialog{border:2px solid var(--encre);border-radius:14px}
+html body dialog>div:first-child{border-bottom:2px solid var(--encre)}
+html body #grand img{border:2px solid var(--encre);border-radius:8px}
+html body #somm{border-block:2px solid var(--encre)}
+html body #somm a{border-radius:8px}
+html body #logos div,html body #couleurs button,html body #b-vue,html body .code{border:2px solid var(--encre);border-radius:14px;box-shadow:5px 5px 0 var(--encre)}
+html body .code{box-shadow:5px 5px 0 var(--v)}
+html body #lettres li,html body #b-tous li{border-top:2px solid var(--encre)}
+html body #blocs i,html body #tuile{border:2px solid var(--encre);border-radius:6px}
+html body #tuile{background:var(--v);box-shadow:8px 8px 0 var(--encre)}
+html body #banc{border:2px solid var(--encre);border-radius:18px}
+html body #ecran{box-shadow:9px 9px 0 var(--v)}
+html body #appel{--mg:max(16px,5vw,calc((100vw - 1240px)/2));margin:0 var(--mg) clamp(50px,7vw,100px);padding:clamp(26px,4vw,60px);background:none}
+html body #appel::before{content:"";position:absolute;z-index:-2;inset:-2px calc(-1*var(--mg)) calc(-1*clamp(50px,7vw,100px) - 2px);background:#fff}
+html body #appel::after{content:"";position:absolute;z-index:-1;inset:0;border-radius:20px;background:var(--encre)}
+html body #appel mark{background:#4fd6b6;color:var(--encre)}
+html body #appel .b.inv{--ombre:#4fd6b6;border-color:#fff}
+html body #appel .b.s{border-color:#fff;background:transparent;box-shadow:none}
+html body #pied{display:flex;flex-direction:column;padding-top:0;background:#fff}
+html body #pied .geant{order:-1;margin:0 calc(-1*var(--g)) -1.800vw;color:#EDF0EF;letter-spacing:-.07em}
+html body #pied .cols{position:relative;margin:0 calc(-1*var(--g));padding:44px var(--g) 0;border-top:2px solid var(--encre);background:#fff}
+html body #pied .bas{padding-bottom:26px;border-top:2px solid var(--encre)}
+html body #app{background:#F2F4F3}
+html body .lat{border-right:2px solid var(--encre);background:#fff}
+html body .lat nav a{border:2px solid transparent;border-radius:8px}
+html body .lat nav a:hover{background:var(--teinte)}
+html body .lat nav a[aria-current=page]{border-color:var(--encre);box-shadow:3px 3px 0 var(--encre)}
+html body .lat nav a em{border:2px solid var(--encre);background:#fff;color:var(--encre)}
+html body .haut-app{background:#fff;border-bottom:2px solid var(--encre);margin-bottom:26px}
+html body .haut-app select,html body .rond{border:2px solid var(--encre);border-radius:8px;box-shadow:none}
+html body .rond em{border:2px solid #fff;height:24px;min-width:24px}
+html body .ava{border:2px solid var(--encre);border-radius:8px}
+html body .kp div,html body .tabl,html body .carte-tp,html body #app .c{box-shadow:4px 4px 0 var(--encre)}
+html body #app .c.pl{box-shadow:6px 6px 0 var(--encre)}
+html body .carte-tp figure{border:2px solid var(--encre);border-radius:8px}
+html body .tabl th{color:var(--encre);background:#F2F4F3;border-bottom:2px solid var(--encre)}
+html body .tabl td{border-top:1px solid #C9D0CD}
+html body .li li{border-top:1px solid #C9D0CD}
+html body .av{height:14px;border:2px solid var(--encre);border-radius:4px;background:#fff}
+html body .av i{border-radius:0}
+html body .barres i{border:2px solid var(--encre);border-radius:6px 6px 0 0;background:#fff}
+html body .choixr label{border:2px solid var(--encre);border-radius:8px;box-shadow:none}
+html body .choixr label:has(:checked){box-shadow:4px 4px 0 var(--encre)}
+html body .acces>aside{border-right:2px solid var(--encre)}
+html body .demo-n{border:2px dashed #8B9793;border-radius:8px;background:#fff}
+html body #toast{border-radius:8px;box-shadow:4px 4px 0 var(--v)}
+html body .tel-n{border-top:2px solid var(--encre)}
+html body .tel-n a{border-radius:8px}
+@keyframes pouls{50%{box-shadow:0 0 0 6px #00a88633}}@keyframes file{to{transform:translateX(-50%)}}@keyframes flotte{to{transform:translate(18px,-46px) rotate(90deg)}}
+@media(min-width:761px) and (min-height:620px) and (min-aspect-ratio:95/100){html body #scene #s0>div{align-items:flex-start;justify-content:center;padding-top:clamp(122px,15.500vh,170px)}html body #scene #s0 .hero{width:min(1000px,86vw);justify-items:center;text-align:center;gap:clamp(12px,2vh,20px)}html body #scene #s0 h1{font-size:clamp(40px,min(5.400vw,8.400vh),76px)}html body #scene #s0 .hero>p{max-width:33em}}
+@media(max-width:1060px){html body #menu{border-top:2px solid var(--encre)}html body.sommet #menu{inset:108px 0 0}html body #menu>a:not(.b),html body .sous>button{border-bottom:2px solid var(--encre)}html body .sous>div{border:0;box-shadow:none}html body #menu>.b+.b{margin:14px 0 0}}
+@media(max-width:760px){html body .duel{grid-template-columns:minmax(0,1fr)}html body #annonce{font-size:14px;gap:8px}html body #annonce .haut{display:none}html body .c,html body .c.pa,html body .c.pl,html body .carte{box-shadow:4px 4px 0 var(--encre)}html body #scene #s0>div{padding-top:126px!important}html body #appel{--mg:12px;padding:24px 20px}html body .acces>aside{border-right:0;border-bottom:2px solid var(--encre)}html body .tabl tr{border-top:2px solid var(--encre)}html body .tabl td{border:0}html body .tabl tbody tr:first-child{border:0}html body .haut-app{margin-bottom:16px}html body #defile li{font-size:18px}}
+@media(max-aspect-ratio:95/100) and (min-width:761px){html body #scene #s0>div{padding-top:150px!important}}
+html body h1,html body h2{line-height:1.13}html body .ouv>*:not(.pix),html body .hero{position:relative}html body #annonce a{flex:none}
+html{overflow-x:clip}
+@media(max-width:760px){html body .barres div{font-size:12px;overflow-wrap:anywhere}}
+@media(max-width:1270px){html body .duo{grid-template-columns:minmax(0,1fr)}}
+html body .tabl td:first-child{min-width:110px}
